@@ -35,11 +35,11 @@
         {
           "name": "voqal-sdk-2.3.0.aar",
           "url": "voqal-sdk-2.3.0.aar",
-          "size": 927883,
-          "sha512": "8a243241eae74727d34ddacb60b1ea0a07a338fed1cb5958132dfe15a40cdb55cfda2fc40004a47a415f2642d83a15ccf548c42cb0d38d8355423d26cb9f2130",
-          "sha256": "e3391e0ea63b202f0f0904dd11e88ebb914f2d8864cb2b39d5b505d057ce4462",
-          "sha1": "651420140f58ef7ffd9faab82842d16a29718a9d",
-          "md5": "1977a1facc35ea1593cbeebb5643dd8f"
+          "size": 941776,
+          "sha512": "120b24a07eda1c3793e463e3ff3fcc7837e9f4055e4940380d7d8e80d1ec48b4c230516f8fe5d879d6d654f493f552fab36007833e80d55cb5c9d4f27f244c71",
+          "sha256": "e9941dc144b01d35597bf2cfcb721f9941d0ed790feb61da21363515aec4f989",
+          "sha1": "bfb91ea2c94d7d006b8e98088de3d08d58b6746d",
+          "md5": "2918b518cfbed24d239f28dd060ad4e8"
         }
       ]
     },
@@ -161,11 +161,11 @@
         {
           "name": "voqal-sdk-2.3.0.aar",
           "url": "voqal-sdk-2.3.0.aar",
-          "size": 927883,
-          "sha512": "8a243241eae74727d34ddacb60b1ea0a07a338fed1cb5958132dfe15a40cdb55cfda2fc40004a47a415f2642d83a15ccf548c42cb0d38d8355423d26cb9f2130",
-          "sha256": "e3391e0ea63b202f0f0904dd11e88ebb914f2d8864cb2b39d5b505d057ce4462",
-          "sha1": "651420140f58ef7ffd9faab82842d16a29718a9d",
-          "md5": "1977a1facc35ea1593cbeebb5643dd8f"
+          "size": 941776,
+          "sha512": "120b24a07eda1c3793e463e3ff3fcc7837e9f4055e4940380d7d8e80d1ec48b4c230516f8fe5d879d6d654f493f552fab36007833e80d55cb5c9d4f27f244c71",
+          "sha256": "e9941dc144b01d35597bf2cfcb721f9941d0ed790feb61da21363515aec4f989",
+          "sha1": "bfb91ea2c94d7d006b8e98088de3d08d58b6746d",
+          "md5": "2918b518cfbed24d239f28dd060ad4e8"
         }
       ]
     }
